@@ -36,8 +36,8 @@
         },
         {
             "id": 6,
-            "name": "lerie",
-            "sirname": "Robocode",
+            "name": "Ksenia",
+            "sirname": "Kozii",
             "photo_url": "https://robocode.digitee.space/assets/header-logo-CZdXph7N.svg",
             "balance": 5000
         },
@@ -78,7 +78,7 @@
             "name": "гарбуз",
             "description": "гарбуз",
             "price": 100,
-            "author_id": 3,
+            "author_id": 4,
             "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtanu4Nr4vNc3HR69FGsabCpaLDrpu6gW2weej-UKhOg&s=10" 
         },
         {
